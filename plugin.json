@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "butter",
+  "version": "1.0.0",
+  "description": "The ultimate social media MCP: multi-account TikTok, Instagram, Threads, and X variants, scheduling, analytics, and automations.",
+  "author": {
+    "name": "HelloButter",
+    "url": "https://hellobutter.io"
+  },
+  "homepage": "https://hellobutter.io/mcp",
+  "repository": "https://github.com/hellobutter/butter-plugin",
+  "license": "MIT",
+  "keywords": ["butter", "tiktok", "instagram", "threads", "x", "mcp", "social"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "butter": { "trust": "untrusted" }
+      }
+    }
+  }
+}

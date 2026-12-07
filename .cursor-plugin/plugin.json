@@ -1,0 +1,23 @@
+{
+  "name": "butter",
+  "displayName": "Butter",
+  "description": "The ultimate social media MCP: multi-account TikTok, Instagram, Threads, and X variants, scheduling, analytics, and automations.",
+  "version": "1.0.0",
+  "author": {
+    "name": "HelloButter",
+    "email": "support@hellobutter.io"
+  },
+  "publisher": "HelloButter",
+  "homepage": "https://hellobutter.io/mcp",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "butter",
+    "tiktok",
+    "instagram",
+    "short-form",
+    "repurpose",
+    "mcp"
+  ],
+  "category": "Marketing"
+}
