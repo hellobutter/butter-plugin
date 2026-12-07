@@ -1,0 +1,10 @@
+{
+  "name": "butter",
+  "version": "1.0.1",
+  "description": "Butter is the ultimate social media MCP: turn one video into hundreds of platform-native variants and post them across many TikTok, Instagram, Threads and X accounts, with scheduling, analytics and automations.",
+  "mcpServers": {
+    "butter": {
+      "httpUrl": "https://mcp.hellobutter.io/mcp"
+    }
+  }
+}

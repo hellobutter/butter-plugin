@@ -13,6 +13,8 @@ This plugin points at Butter's hosted MCP server. It does not include server cod
 
 Add the plugin from the marketplace, or connect the server URL above in Cursor, Grok Bot, or Grok. The client registers itself and opens Butter's sign-in page. A workspace on any plan, including Free, with at least one client and one connected account is enough to exercise the tools.
 
+Gemini CLI: `gemini extensions install https://github.com/hellobutter/butter-plugin`. The extension connects `https://mcp.hellobutter.io/mcp` and Gemini CLI handles the Butter sign-in.
+
 ## Try it
 
 1. Ask who you are signed in as.
